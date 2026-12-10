@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.ajansblackgri-source/pipeguard-mcp",
+  "description": "Zero-Retention MCP server for AI agents: RAM-only Peppol/UBL XML parsing (XXE-safe), TLS/SPF/DMARC domain audits, IBAN & GS1 validation.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/ajansblackgri-source/pipeguard-mcp",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.usepipeguard.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from https://usepipeguard.com",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
