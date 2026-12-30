@@ -57,3 +57,10 @@ Add the following configuration to your `claude_desktop_config.json` or `.cursor
 ## License
 
 MIT License — See [B2B Terms of Service](https://api.usepipeguard.com/legal/tos) and [Data Processing Agreement](https://api.usepipeguard.com/legal/dpa) for hosted API usage.
+
+
+## Project contact
+
+For technical feedback and collaboration: [Samet Şiranlı (Samet Siranli)](https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862).
+
+Project: [PipeGuard](https://usepipeguard.com).
